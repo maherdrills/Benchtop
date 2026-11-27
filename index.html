@@ -4,18 +4,34 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>BENCHTOP | The Engineering Student Hub</title>
+<meta name="description" content="Free tools for engineering students: GPA calculator, unit converter, formula sheets, mock tests and career info for electrical, mechanical, chemical, civil and computer engineering.">
+<meta name="theme-color" content="#0A0D10">
+<link rel="canonical" href="https://maherdrills.github.io/Benchtop/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230A0D10'/%3E%3Crect x='6' y='9' width='20' height='5' rx='1.5' fill='%23FF9F1C'/%3E%3Crect x='6' y='18' width='20' height='5' rx='1.5' fill='%23FF9F1C'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BENCHTOP">
+<meta property="og:title" content="BENCHTOP | The Engineering Student Hub">
+<meta property="og:description" content="GPA calculator, unit converter, formula sheets, mock tests and careers for engineering students.">
+<meta property="og:url" content="https://maherdrills.github.io/Benchtop/">
+<meta property="og:image" content="https://maherdrills.github.io/Benchtop/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="BENCHTOP | The Engineering Student Hub">
+<meta name="twitter:description" content="GPA calculator, unit converter, formula sheets, mock tests and careers for engineering students.">
+<meta name="twitter:image" content="https://maherdrills.github.io/Benchtop/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;700&family=Outfit:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Outfit:wght@600;700;800&family=STIX+Two+Text:wght@500;600&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add("js")</script>
 <style>
-:root{--bg:#0A0D10;--card:#11161B;--ink:#F2F4F5;--muted:#8E9AA3;--line:#273038;--pri:#FF9F1C;--pri-ink:#0A0D10;--mint:#2EC4B6;--warm:#FFB703;--ok:#2ECC71;--bad:#FF5C5C;
+:root{--bg:#0A0D10;--card:#11161B;--ink:#F2F4F5;--muted:#A7B2BA;--line:#273038;--pri:#FF9F1C;--pri-ink:#0A0D10;--mint:#2EC4B6;--warm:#FFB703;--ok:#2ECC71;--bad:#FF5C5C;
   box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0A0D10;--card:#11161B;--ink:#F2F4F5;--muted:#8E9AA3;--line:#273038;--pri:#FF9F1C;--pri-ink:#0A0D10;--mint:#2EC4B6;--ok:#2ECC71;--bad:#FF5C5C}
-:root[data-theme="dark"]{color-scheme:dark;--bg:#0A0D10;--card:#11161B;--ink:#F2F4F5;--muted:#8E9AA3;--line:#273038;--pri:#FF9F1C;--pri-ink:#0A0D10;--mint:#2EC4B6;--ok:#2ECC71;--bad:#FF5C5C}}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0A0D10;--card:#11161B;--ink:#F2F4F5;--muted:#A7B2BA;--line:#273038;--pri:#FF9F1C;--pri-ink:#0A0D10;--mint:#2EC4B6;--ok:#2ECC71;--bad:#FF5C5C}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0A0D10;--card:#11161B;--ink:#F2F4F5;--muted:#A7B2BA;--line:#273038;--pri:#FF9F1C;--pri-ink:#0A0D10;--mint:#2EC4B6;--ok:#2ECC71;--bad:#FF5C5C}}
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:calc(5rem + env(safe-area-inset-top,0px))}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.6 "DM Sans",system-ui,sans-serif}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 "Atkinson Hyperlegible",system-ui,sans-serif}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--card);z-index:30}
 h1,h2,h3{font-family:Outfit,system-ui,sans-serif;line-height:1.1;margin:0}
 a{color:var(--pri)}
@@ -43,11 +59,11 @@ input,select{font:inherit;color:var(--ink);background:var(--bg);border:1.5px sol
 input:focus,select:focus{border-color:var(--pri)}
 .grid2{display:grid;gap:.9rem;grid-template-columns:1fr 1fr}
 .stack{display:grid;gap:.9rem}
-.btn{font:700 1rem "DM Sans",sans-serif;background:var(--pri);color:var(--pri-ink);border:0;border-radius:10px;padding:.7rem 1.2rem;cursor:pointer;transition:transform .15s}
+.btn{font:700 1rem "Atkinson Hyperlegible",sans-serif;background:var(--pri);color:var(--pri-ink);border:0;border-radius:10px;padding:.7rem 1.2rem;cursor:pointer;transition:transform .15s}
 .btn:hover{transform:translateY(-2px)}
 .btn.ghost{background:transparent;color:var(--pri);border:1.5px solid var(--pri)}
 .tabs{display:flex;gap:.5rem;overflow-x:auto;margin-bottom:1.25rem;padding-bottom:.25rem}
-.tabs button{flex:0 0 auto;font:500 .95rem "DM Sans",sans-serif;padding:.5rem 1rem;border-radius:99px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;transition:background .2s,color .2s}
+.tabs button{flex:0 0 auto;font:500 .95rem "Atkinson Hyperlegible",sans-serif;padding:.5rem 1rem;border-radius:99px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;transition:background .2s,color .2s}
 .tabs button[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .row{display:grid;grid-template-columns:1.4fr 1fr .8fr auto;gap:.6rem;margin-bottom:.6rem;align-items:center}
 .x{border:0;background:transparent;color:var(--muted);font-size:1.4rem;cursor:pointer;line-height:1}
@@ -57,7 +73,7 @@ input:focus,select:focus{border-color:var(--pri)}
 .fgrid{display:grid;gap:.9rem;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
 .f{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem}
 .f b{display:block;font-weight:500;color:var(--muted);font-size:.9rem;margin-bottom:.25rem}
-.f code{font:500 1.05rem/1.4 "DM Sans",sans-serif;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.f code{font:500 1.05rem/1.4 "Atkinson Hyperlegible",sans-serif;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
 .q{border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;margin:0 0 .9rem;background:var(--card)}
 .q legend{font-weight:700;padding:0 .4rem}
 .q label{display:flex;gap:.6rem;align-items:center;font-weight:400;padding:.3rem .4rem;border-radius:8px}
@@ -74,7 +90,7 @@ input:focus,select:focus{border-color:var(--pri)}
 .news a{display:block;padding:.7rem 0;border-top:1px solid var(--line);color:var(--ink);text-decoration:none}
 .news a:hover strong{color:var(--pri)}
 .news small{color:var(--muted);display:block}
-footer{max-width:1100px;margin:0 auto;padding:4rem 1.25rem 3rem;color:var(--muted);font-size:.9rem}
+footer{max-width:1100px;margin:0 auto;padding:4rem 1.25rem 3rem;color:var(--muted);font-size:.95rem}
 .js .rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0)*90ms)}
 .js .rv.in{opacity:1;transform:none}
 @media (min-width:860px){.cols{grid-template-columns:1.1fr 1fr}}
@@ -82,10 +98,11 @@ footer{max-width:1100px;margin:0 auto;padding:4rem 1.25rem 3rem;color:var(--mute
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rv{opacity:1;transform:none;transition:none}.bar i span{transition:none}.btn{transition:none}}
 .tool-strip{max-width:1100px;margin:0 auto;padding:0 1.25rem 5rem;display:grid;grid-template-columns:repeat(4,1fr);gap:.75rem}
 .tool-card{min-height:150px;padding:1.25rem;border:1px solid var(--line);border-radius:12px;background:linear-gradient(145deg,rgba(255,159,28,.045),var(--card));display:flex;flex-direction:column;justify-content:space-between;transition:transform .2s ease,border-color .2s ease,background .2s ease}
+a.tool-card{color:var(--ink);text-decoration:none}
 .tool-card:hover{transform:translateY(-4px);border-color:rgba(255,159,28,.45);background:linear-gradient(145deg,rgba(255,159,28,.09),var(--card))}
 .tool-num{font:600 .68rem Outfit,sans-serif;letter-spacing:.12em;color:var(--pri)}
 .tool-card strong{display:block;font:700 1.05rem Outfit,sans-serif;letter-spacing:.04em;margin-bottom:.35rem}
-.tool-card p{margin:0;color:var(--muted);font-size:.82rem;line-height:1.45}
+.tool-card p{margin:0;color:var(--muted);font-size:.95rem;line-height:1.45}
 .tool-arrow{align-self:flex-end;color:var(--pri);font-size:1.1rem}
 @media (max-width:800px){.tool-strip{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:500px){.tool-strip{grid-template-columns:1fr;padding-bottom:3rem}}
@@ -122,9 +139,12 @@ footer{max-width:1100px;margin:0 auto;padding:4rem 1.25rem 3rem;color:var(--mute
 .fgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}
 .f{min-height:100px;padding:1.15rem 1.25rem;border:1px solid var(--line);border-radius:10px;background:linear-gradient(145deg,rgba(255,159,28,.035),var(--card));display:flex;flex-direction:column;justify-content:center;gap:.55rem;transition:transform .2s ease,border-color .2s ease}
 .f:hover{transform:translateY(-3px);border-color:rgba(255,159,28,.4)}
-.f b{font:600 .82rem Outfit,sans-serif;color:var(--muted);letter-spacing:.02em}
-.f code{font:600 1rem/1.4 "DM Mono",monospace;color:var(--pri);background:none;padding:0}
+.f b{font:700 .92rem "Atkinson Hyperlegible",sans-serif;color:var(--muted)}
+.f code{font:500 1.2rem/1.5 "STIX Two Text",Georgia,serif;color:var(--pri);background:none;padding:0}
 @media (max-width:700px){.fgrid{grid-template-columns:1fr}}
+.f code sub,.f code sup{font-size:.7em;line-height:0}
+.q .why{margin:.6rem .4rem 0;color:var(--muted);font-size:.95rem}
+.qbar{display:flex;gap:.75rem;align-items:center;flex-wrap:wrap}
 </style>
 </head>
 <body>
@@ -167,10 +187,10 @@ footer{max-width:1100px;margin:0 auto;padding:4rem 1.25rem 3rem;color:var(--mute
 </section>
 
 <section class="tool-strip">
-  <div class="tool-card rv"><span class="tool-num">01</span><div><strong>CALCULATE</strong><p>GPA, grades and engineering numbers.</p></div><span class="tool-arrow">↗</span></div>
-  <div class="tool-card rv" style="--i:1"><span class="tool-num">02</span><div><strong>CONVERT</strong><p>Units, quantities and engineering values.</p></div><span class="tool-arrow">↗</span></div>
-  <div class="tool-card rv" style="--i:2"><span class="tool-num">03</span><div><strong>REVISE</strong><p>Formula sheets built for fast revision.</p></div><span class="tool-arrow">↗</span></div>
-  <div class="tool-card rv" style="--i:3"><span class="tool-num">04</span><div><strong>BUILD</strong><p>Careers, industries and engineering skills.</p></div><span class="tool-arrow">↗</span></div>
+  <a class="tool-card rv" href="#gpa"><span class="tool-num">01</span><div><strong>CALCULATE</strong><p>GPA, grades and engineering numbers.</p></div><span class="tool-arrow" aria-hidden="true">↗</span></a>
+  <a class="tool-card rv" style="--i:1" href="#convert"><span class="tool-num">02</span><div><strong>CONVERT</strong><p>Units, quantities and engineering values.</p></div><span class="tool-arrow" aria-hidden="true">↗</span></a>
+  <a class="tool-card rv" style="--i:2" href="#formulas"><span class="tool-num">03</span><div><strong>REVISE</strong><p>Formula sheets built for fast revision.</p></div><span class="tool-arrow" aria-hidden="true">↗</span></a>
+  <a class="tool-card rv" style="--i:3" href="#careers"><span class="tool-num">04</span><div><strong>BUILD</strong><p>Careers, industries and engineering skills.</p></div><span class="tool-arrow" aria-hidden="true">↗</span></a>
 </section>
 
 <section id="gpa">
@@ -218,7 +238,7 @@ footer{max-width:1100px;margin:0 auto;padding:4rem 1.25rem 3rem;color:var(--mute
 
 <section id="tests">
   <h2 class="rv">TEST YOURSELF</h2>
-  <p class="sub rv">See if you actually remember anything from that lecture.</p>
+  <p class="sub rv">See if you actually remember anything from that lecture. Each set picks 10 random questions.</p>
   <div class="tabs rv" id="tt" role="tablist"></div>
   <div id="tp"></div>
 </section>
@@ -266,29 +286,100 @@ function tabs(id,fn){const el=$(id);el.innerHTML=M.map((m,i)=>`<button role="tab
 
 /* formulas */
 const F=[
-[["Ohm’s law","V = I·R"],["Power","P = V·I = I²·R"],["Resistors in series","R = R₁ + R₂ + …"],["Resistors in parallel","1/R = 1/R₁ + 1/R₂ + …"],["Kirchhoff’s laws","ΣI = 0 at a node, ΣV = 0 around a loop"],["Capacitor energy","E = ½·C·V²"],["RC time constant","τ = R·C"],["Resonance","f₀ = 1 / (2π·√(LC))"],["Three-phase power","P = √3·V_L·I_L·cos φ"],["Ideal transformer","Vp / Vs = Np / Ns"]],
-[["Newton’s second law","ΣF = m·a"],["Normal stress","σ = F / A"],["Strain","ε = ΔL / L"],["Hooke’s law","σ = E·ε"],["Bending stress","σ = M·y / I"],["Beam deflection (central load)","δ = P·L³ / (48·E·I)"],["Torsion","τ = T·r / J"],["Kinetic energy","KE = ½·m·v²"],["Carnot efficiency","η = 1 − T_c / T_h"],["Bernoulli equation","p + ½ρv² + ρgh = constant"],["Reynolds number","Re = ρ·v·D / μ"]],
-[["Ideal gas law","P·V = n·R·T"],["Mole balance","In − Out + Generation = Accumulation"],["Conversion","X = (N₀ − N) / N₀"],["Arrhenius equation","k = A·e^(−Eₐ / RT)"],["Gibbs free energy","ΔG = ΔH − T·ΔS"],["Raoult’s law","pᵢ = xᵢ·pᵢ^sat"],["Fick’s law","J = −D·dC/dx"],["Fourier’s law","q = −k·dT/dx"],["Heat exchanger","Q = U·A·ΔT_lm"],["CSTR design","V = F_A0·X / (−r_A)"]],
-[["Bending stress","σ = M·y / I"],["Shear stress in beams","τ = V·Q / (I·b)"],["Max moment, simply supported UDL","M = w·L² / 8"],["Euler buckling load","P_cr = π²·E·I / (K·L)²"],["Continuity","Q = A·v"],["Manning’s equation","V = (1/n)·R^(2/3)·S^(1/2)"],["Darcy’s law","Q = −K·A·dh/dl"],["Effective stress","σ′ = σ − u"],["Axial deformation","δ = P·L / (A·E)"]],
-[["Values of n bits","2ⁿ possible values"],["De Morgan’s laws","¬(A·B) = ¬A + ¬B"],["CPU time","T = IC × CPI / f"],["Amdahl’s law","S = 1 / ((1 − p) + p / s)"],["Average memory access time","AMAT = hit time + miss rate × penalty"],["Dynamic power","P = α·C·V²·f"],["Nyquist rate","f_s ≥ 2·f_max"],["Shannon capacity","C = B·log₂(1 + S/N)"],["Master theorem form","T(n) = a·T(n/b) + f(n)"],["Binary search","O(log n) comparisons"]]];
-tabs("#ft",i=>{$("#fp").innerHTML=F[i].map(f=>`<div class="f"><b>${f[0]}</b><code>${f[1]}</code></div>`).join("")});
+[["Ohm’s law","V = I·R"],["Power","P = V·I = I²·R"],["Resistors in series","R = R₁ + R₂ + …"],["Resistors in parallel","1/R = 1/R₁ + 1/R₂ + …"],["Kirchhoff’s laws","ΣI = 0 at a node, ΣV = 0 around a loop"],["Capacitor energy","E = ½·C·V²"],["RC time constant","τ = R·C"],["Resonance","f₀ = 1 / (2π·√(LC))"],["Three-phase power","P = √3·V_L·I_L·cos φ"],["Ideal transformer","Vp / Vs = Np / Ns"],["Charge on a capacitor","Q = C·V"],["Capacitors in series","1/C = 1/C₁ + 1/C₂ + …"],["Capacitors in parallel","C = C₁ + C₂ + …"],["Inductor voltage","V = L·dI/dt"],["Inductor energy","E = ½·L·I²"],["Voltage divider","V_out = V_in·R₂ / (R₁ + R₂)"],["Inductive reactance","X_L = 2π·f·L"],["Capacitive reactance","X_C = 1 / (2π·f·C)"],["Series RLC impedance","Z = √(R² + (X_L − X_C)²)"],["RMS of a sine wave","V_rms = V_peak / √2"],["Power factor","PF = cos φ = P / S"],["Synchronous speed","n_s = 120·f / p"],["Q factor (series RLC)","Q = (1/R)·√(L/C)"]],
+[["Newton’s second law","ΣF = m·a"],["Normal stress","σ = F / A"],["Strain","ε = ΔL / L"],["Hooke’s law","σ = E·ε"],["Bending stress","σ = M·y / I"],["Beam deflection (central load)","δ = P·L³ / (48·E·I)"],["Torsion","τ = T·r / J"],["Kinetic energy","KE = ½·m·v²"],["Carnot efficiency","η = 1 − T_c / T_h"],["Bernoulli equation","p + ½ρv² + ρgh = constant"],["Reynolds number","Re = ρ·v·D / μ"],["Moment of a force","M = F·d"],["Work","W = F·d·cos θ"],["Rotational power","P = T·ω"],["Shear stress","τ = F / A"],["Shear modulus","G = E / (2·(1 + ν))"],["Poisson’s ratio","ν = −ε_lat / ε_axial"],["Thermal expansion","ΔL = α·L·ΔT"],["Second moment of area (rectangle)","I = b·h³ / 12"],["Centripetal force","F = m·v² / r"],["First law of thermodynamics","ΔU = Q − W"],["Hydrostatic pressure","P = ρ·g·h"],["Darcy–Weisbach","h_f = f·(L/D)·v² / (2g)"],["Convection heat transfer","Q = h·A·ΔT"],["Gear ratio","i = N₂ / N₁ = ω₁ / ω₂"]],
+[["Ideal gas law","P·V = n·R·T"],["Mole balance","In − Out + Generation = Accumulation"],["Conversion","X = (N₀ − N) / N₀"],["Arrhenius equation","k = A·e^(−Eₐ / RT)"],["Gibbs free energy","ΔG = ΔH − T·ΔS"],["Raoult’s law","pᵢ = xᵢ·pᵢ^sat"],["Fick’s law","J = −D·dC/dx"],["Fourier’s law","q = −k·dT/dx"],["Heat exchanger","Q = U·A·ΔT_lm"],["CSTR design","V = F_A0·X / (−r_A)"],["Molarity","M = n / V"],["Rate law (nth order)","−r_A = k·C_A^n"],["First-order batch decay","C_A = C_A0·e^(−k·t)"],["First-order half-life","t½ = ln 2 / k"],["PFR design","V = F_A0 · ∫ dX / (−r_A)"],["Equilibrium constant","ΔG° = −R·T·ln K"],["Van’t Hoff equation","d(ln K)/dT = ΔH° / (R·T²)"],["Sensible heat","Q = m·c_p·ΔT"],["Dalton’s law","P_total = ΣPᵢ"],["Henry’s law","pᵢ = Hᵢ·xᵢ"],["Log-mean temperature difference","ΔT_lm = (ΔT₁ − ΔT₂) / ln(ΔT₁ / ΔT₂)"],["Hagen–Poiseuille","ΔP = 128·μ·L·Q / (π·D⁴)"],["Yield","Yield = actual / theoretical"]],
+[["Bending stress","σ = M·y / I"],["Shear stress in beams","τ = V·Q / (I·b)"],["Max moment, simply supported UDL","M = w·L² / 8"],["Euler buckling load","P_cr = π²·E·I / (K·L)²"],["Continuity","Q = A·v"],["Manning’s equation","V = (1/n)·R^(2/3)·S^(1/2)"],["Darcy’s law","Q = −K·A·dh/dl"],["Effective stress","σ′ = σ − u"],["Axial deformation","δ = P·L / (A·E)"],["Axial stress","σ = P / A"],["Section modulus","S = I / c"],["Radius of gyration","r = √(I / A)"],["Slenderness ratio","λ = K·L / r"],["Max moment, point load at midspan","M = P·L / 4"],["Max deflection, simply supported UDL","δ = 5·w·L⁴ / (384·E·I)"],["Cantilever tip deflection","δ = P·L³ / (3·E·I)"],["Hydrostatic pressure","p = γ·h"],["Hydraulic radius","R = A / P_w"],["Void ratio","e = V_v / V_s"],["Porosity","n = V_v / V"],["Mohr–Coulomb strength","τ = c + σ′·tan φ"],["Rankine active coefficient","K_a = (1 − sin φ) / (1 + sin φ)"],["Rational method (peak runoff)","Q = C·i·A"]],
+[["Values of n bits","2ⁿ possible values"],["De Morgan’s laws","¬(A·B) = ¬A + ¬B"],["CPU time","T = IC × CPI / f"],["Amdahl’s law","S = 1 / ((1 − p) + p / s)"],["Average memory access time","AMAT = hit time + miss rate × penalty"],["Dynamic power","P = α·C·V²·f"],["Nyquist rate","f_s ≥ 2·f_max"],["Shannon capacity","C = B·log₂(1 + S/N)"],["Master theorem form","T(n) = a·T(n/b) + f(n)"],["Binary search","O(log n) comparisons"],["Two’s complement range","−2ⁿ⁻¹ to 2ⁿ⁻¹ − 1"],["Clock period","T_clk = 1 / f"],["Speedup","Speedup = T_old / T_new"],["Hit rate","Hit rate = 1 − miss rate"],["Absorption law","A + A·B = A"],["Information entropy","H = −Σ pᵢ·log₂ pᵢ"],["Hamming code check bits","2^r ≥ m + r + 1"],["Quantisation SNR","SNR ≈ 6.02·N + 1.76 dB"],["Bandwidth–delay product","BDP = bandwidth × RTT"],["Transmission time","t = L / R"],["Merge sort","O(n log n)"],["Bubble sort","O(n²)"],["Little’s law","L = λ·W"]]];
+const fx=s=>s.replace(/\^\(([^)]*)\)/g,"<sup>$1</sup>").replace(/\^([A-Za-z0-9]+)/g,"<sup>$1</sup>").replace(/_([A-Za-z0-9]+)/g,"<sub>$1</sub>");
+tabs("#ft",i=>{$("#fp").innerHTML=F[i].map(f=>`<div class="f"><b>${f[0]}</b><code>${fx(f[1])}</code></div>`).join("")});
 
 /* tests */
 const T=[
-[["A 12 V source is connected across a 4 Ω resistor. What is the current?",["2 A","3 A","4 A","48 A"],1],["Three 6 Ω resistors are connected in parallel. The total resistance is:",["2 Ω","6 Ω","12 Ω","18 Ω"],0],["The time constant of an RC circuit with R = 10 kΩ and C = 100 µF is:",["0.1 s","1 s","10 s","100 s"],1],["Which component stores energy in a magnetic field?",["Resistor","Capacitor","Inductor","Diode"],2],["A transformer has 1000 primary turns and 100 secondary turns. With 230 V on the primary, the secondary voltage is:",["23 V","2300 V","10 V","46 V"],0]],
-[["A 20 kN force acts on a 100 mm² cross-section. The stress is:",["20 MPa","200 MPa","2 MPa","2000 MPa"],1],["Hooke’s law relates stress and strain through:",["Poisson’s ratio","Young’s modulus","Density","Specific heat"],1],["The Carnot efficiency between 600 K and 300 K is:",["25%","50%","75%","100%"],1],["The kinetic energy of a 2 kg mass moving at 3 m/s is:",["6 J","9 J","12 J","18 J"],1],["Pipe flow is usually laminar when the Reynolds number is below about:",["100","2300","10 000","100 000"],1]],
-[["At 0 °C and 1 atm, one mole of an ideal gas occupies about:",["11.2 L","22.4 L","24.8 L","44.8 L"],1],["For a steady-state process with no reaction, the mole balance says:",["In = Out","In > Out","In = 0","Out = 0"],0],["At constant T and P, a negative ΔG means the process is:",["Non-spontaneous","Spontaneous","At equilibrium only","Impossible"],1],["According to the Arrhenius equation, raising the temperature usually makes the rate constant:",["Smaller","Unchanged","Larger","Zero"],2],["Which unit operation separates components by differences in volatility?",["Filtration","Distillation","Centrifugation","Sieving"],1]],
-[["The Euler buckling load of a column is proportional to:",["L","1/L²","L²","1/L"],1],["Concrete is strongest in:",["Tension","Compression","Torsion","Bending only"],1],["Water flows at 3 m/s through a pipe of area 0.02 m². The flow rate is:",["0.06 m³/s","0.6 m³/s","6 m³/s","0.0067 m³/s"],0],["Terzaghi’s effective stress is:",["σ + u","σ − u","σ × u","σ / u"],1],["The maximum bending moment of a simply supported beam under a uniform load w over span L is:",["wL/8","wL²/8","wL²/4","wL/2"],1]],
-[["The largest unsigned integer in 8 bits is:",["127","255","256","511"],1],["De Morgan’s law says ¬(A·B) equals:",["¬A·¬B","¬A + ¬B","A + B","A·¬B"],1],["Binary search on a sorted array has time complexity:",["O(n)","O(log n)","O(n log n)","O(1)"],1],["If 50% of a program is sped up infinitely, Amdahl’s law gives a maximum overall speedup of:",["1.5×","2×","4×","Unlimited"],1],["Which data structure follows first-in, first-out order?",["Stack","Queue","Tree","Heap"],1]]];
-tabs("#tt",i=>{
-  const pool=[...T[i]];
-  const t=pool.sort(()=>Math.random()-0.5).slice(0,5).map(q=>{
-    const options=q[1].map((text,index)=>({text,index}));
-    options.sort(()=>Math.random()-0.5);
-    return [q[0],options.map(o=>o.text),options.findIndex(o=>o.index===q[2])];
-  });
-  $("#tp").innerHTML=t.map((q,n)=>`<fieldset class="q"><legend>${n+1}. ${q[0]}</legend>${q[1].map((o,k)=>`<label data-k="${k}"><input type="radio" name="q${n}" value="${k}"> ${o}</label>`).join("")}</fieldset>`).join("")+`<button class="btn" id="chk" type="button">Check answers</button> <span class="big" id="sc" style="font-size:1.6rem"></span>`;
-  $("#chk").onclick=()=>{let s=0;t.forEach((q,n)=>{const ls=document.querySelectorAll(`[name=q${n}]`);ls.forEach(r=>{const l=r.parentElement;l.classList.remove("ok","bad");if(+r.value===q[2])l.classList.add("ok");else if(r.checked)l.classList.add("bad");if(r.checked&&+r.value===q[2])s++})});$("#sc").textContent=`${s} / ${t.length}`}});
+[["A 12 V source is connected across a 4 Ω resistor. What is the current?",["2 A","3 A","4 A","48 A"],1,"I = V / R = 12 / 4 = 3 A."],
+["Three 6 Ω resistors are connected in parallel. The total resistance is:",["2 Ω","6 Ω","12 Ω","18 Ω"],0,"Identical resistors in parallel give R / n = 6 / 3 = 2 Ω."],
+["The time constant of an RC circuit with R = 10 kΩ and C = 100 µF is:",["0.1 s","1 s","10 s","100 s"],1,"τ = R·C = 10 000 × 0.0001 = 1 s."],
+["Which component stores energy in a magnetic field?",["Resistor","Capacitor","Inductor","Diode"],2,"An inductor stores energy as ½·L·I² in its magnetic field."],
+["A transformer has 1000 primary turns and 100 secondary turns. With 230 V on the primary, the secondary voltage is:",["23 V","2300 V","10 V","46 V"],0,"Vs = Vp × Ns / Np = 230 × 100 / 1000 = 23 V."],
+["A 10 Ω resistor carries 2 A. The power it dissipates is:",["20 W","40 W","5 W","100 W"],1,"P = I²·R = 4 × 10 = 40 W."],
+["Two 4 µF capacitors are connected in series. The total capacitance is:",["8 µF","4 µF","2 µF","16 µF"],2,"In series, C = C₁·C₂ / (C₁ + C₂) = 16 / 8 = 2 µF."],
+["A sine wave has a peak of 311 V. Its RMS value is about:",["220 V","311 V","440 V","155 V"],0,"V_rms = V_peak / √2 ≈ 311 / 1.414 ≈ 220 V."],
+["The power factor of a purely resistive load is:",["0","0.5","1","Infinity"],2,"Voltage and current are in phase, so cos φ = 1."],
+["A 4-pole machine runs on a 50 Hz supply. Its synchronous speed is:",["750 rpm","1000 rpm","1500 rpm","3000 rpm"],2,"n_s = 120·f / p = 120 × 50 / 4 = 1500 rpm."],
+["Kirchhoff’s current law says that at any node:",["The voltages add to zero","The currents entering equal the currents leaving","The current is always zero","Voltage equals current"],1,"KCL is conservation of charge at a node."],
+["The resonant frequency of an LC circuit with L = 1 mH and C = 1 µF is about:",["500 Hz","1.6 kHz","5 kHz","50 kHz"],2,"f₀ = 1 / (2π√(LC)) = 1 / (2π√(1×10⁻⁹)) ≈ 5.03 kHz."],
+["An ideal diode conducts when it is:",["Reverse biased","Forward biased","Unpowered","Above its breakdown voltage only"],1,"A forward-biased diode conducts (after about 0.7 V for silicon)."],
+["A voltage divider has R₁ = R₂ and a 10 V input. The output is:",["2.5 V","5 V","10 V","20 V"],1,"V_out = V_in × R₂ / (R₁ + R₂) = 10 × ½ = 5 V."],
+["The energy stored in a 100 µF capacitor charged to 10 V is:",["0.5 mJ","5 mJ","50 mJ","1 mJ"],1,"E = ½·C·V² = 0.5 × 100×10⁻⁶ × 100 = 5 mJ."]],
+[["A 20 kN force acts on a 100 mm² cross-section. The stress is:",["20 MPa","200 MPa","2 MPa","2000 MPa"],1,"σ = F / A = 20 000 N / 100 mm² = 200 MPa."],
+["Hooke’s law relates stress and strain through:",["Poisson’s ratio","Young’s modulus","Density","Specific heat"],1,"σ = E·ε, where E is Young’s modulus."],
+["The Carnot efficiency between 600 K and 300 K is:",["25%","50%","75%","100%"],1,"η = 1 − T_c / T_h = 1 − 300 / 600 = 0.5."],
+["The kinetic energy of a 2 kg mass moving at 3 m/s is:",["6 J","9 J","12 J","18 J"],1,"KE = ½·m·v² = ½ × 2 × 9 = 9 J."],
+["Pipe flow is usually laminar when the Reynolds number is below about:",["100","2300","10 000","100 000"],1,"Flow in a pipe stays laminar below roughly Re = 2300."],
+["A 100 N force acts perpendicular at 0.5 m from a pivot. The moment is:",["50 N·m","200 N·m","0.5 N·m","100 N·m"],0,"M = F·d = 100 × 0.5 = 50 N·m."],
+["A shaft transmits 50 N·m of torque at 100 rad/s. The power is:",["500 W","5 kW","50 kW","0.5 W"],1,"P = T·ω = 50 × 100 = 5000 W."],
+["A 2 m steel bar (α = 12×10⁻⁶ per K) is heated by 50 K. It lengthens by:",["0.12 mm","1.2 mm","12 mm","0.012 mm"],1,"ΔL = α·L·ΔT = 12×10⁻⁶ × 2 × 50 = 1.2 mm."],
+["The first law of thermodynamics for a closed system is:",["ΔU = Q − W","ΔU = Q·W","ΔS = Q / T only","ΔH = 0 always"],0,"Internal energy change equals heat added minus work done by the system."],
+["The gauge pressure at 10 m depth in water is about:",["9.8 kPa","98 kPa","980 kPa","1 kPa"],1,"P = ρ·g·h = 1000 × 9.81 × 10 ≈ 98 kPa."],
+["A rectangle 50 mm wide and 100 mm tall has a second moment of area about its centroid of:",["4.17×10⁶ mm⁴","1.04×10⁶ mm⁴","2.5×10⁶ mm⁴","16.7×10⁶ mm⁴"],0,"I = b·h³ / 12 = 50 × 100³ / 12 ≈ 4.17×10⁶ mm⁴."],
+["A 20-tooth gear drives a 60-tooth gear. The driven gear turns:",["Three times faster","At one third of the speed","At the same speed","Six times slower"],1,"Speed ratio = N₁ / N₂ = 20 / 60 = 1/3."],
+["A 2 kg mass moves at 3 m/s on a circle of radius 1.5 m. The centripetal force is:",["4 N","9 N","12 N","27 N"],2,"F = m·v² / r = 2 × 9 / 1.5 = 12 N."],
+["The Poisson’s ratio of most metals is about:",["0.3","3","0.003","1.5"],0,"Metals typically have ν between 0.25 and 0.35."],
+["Which of these has the highest thermal conductivity?",["Wood","Water","Stainless steel","Copper"],3,"Copper conducts heat at about 400 W/m·K, far above the others."]],
+[["At 0 °C and 1 atm, one mole of an ideal gas occupies about:",["11.2 L","22.4 L","24.8 L","44.8 L"],1,"V = nRT / P ≈ 22.4 L at 0 °C and 1 atm."],
+["For a steady-state process with no reaction, the mole balance says:",["In = Out","In > Out","In = 0","Out = 0"],0,"With no accumulation or generation, In = Out."],
+["At constant T and P, a negative ΔG means the process is:",["Non-spontaneous","Spontaneous","At equilibrium only","Impossible"],1,"ΔG < 0 means the process can proceed spontaneously."],
+["According to the Arrhenius equation, raising the temperature usually makes the rate constant:",["Smaller","Unchanged","Larger","Zero"],2,"k = A·e^(−Eₐ/RT) increases as T rises."],
+["Which unit operation separates components by differences in volatility?",["Filtration","Distillation","Centrifugation","Sieving"],1,"Distillation exploits differences in boiling point and volatility."],
+["A first-order reaction has k = 0.1 min⁻¹. Its half-life is about:",["0.69 min","6.9 min","10 min","69 min"],1,"t½ = ln 2 / k = 0.693 / 0.1 ≈ 6.9 min."],
+["2 mol of NaOH are dissolved to make 4 L of solution. The molarity is:",["0.5 M","2 M","8 M","0.25 M"],0,"M = n / V = 2 / 4 = 0.5 mol/L."],
+["10 mol of A are fed and 2 mol remain unreacted. The conversion is:",["20%","80%","8%","12.5%"],1,"X = (N₀ − N) / N₀ = (10 − 2) / 10 = 0.8."],
+["A catalyst works by:",["Changing ΔG of the reaction","Lowering the activation energy","Shifting the equilibrium constant","Being consumed in the reaction"],1,"A catalyst speeds up a reaction without changing its equilibrium."],
+["For an ideal solution, Raoult’s law says the partial pressure of a component equals:",["Mole fraction × pure-component saturation pressure","Mole fraction ÷ saturation pressure","Total pressure × liquid mole fraction","Saturation pressure ÷ total pressure"],0,"pᵢ = xᵢ·pᵢ^sat."],
+["The Reynolds number compares:",["Inertial to viscous forces","Viscous to inertial forces","Pressure to gravity","Heat to mass transfer"],0,"Re = ρ·v·D / μ is the ratio of inertial to viscous forces."],
+["How much heat warms 2 kg of water by 10 K (c_p = 4.18 kJ/kg·K)?",["8.4 kJ","41.8 kJ","83.6 kJ","836 kJ"],2,"Q = m·c_p·ΔT = 2 × 4.18 × 10 = 83.6 kJ."],
+["In an ideal CSTR at steady state, the concentration inside the tank is:",["Uniform and equal to the exit concentration","Varying along the length","Zero","Equal to the inlet concentration"],0,"Perfect mixing means the tank contents match the outlet stream."],
+["Raising the pressure on N₂ + 3H₂ ⇌ 2NH₃ shifts the equilibrium:",["Toward the reactants","Toward ammonia","Not at all","Toward nitrogen only"],1,"Fewer gas moles on the product side, so higher pressure favors ammonia."],
+["Dynamic viscosity is measured in:",["Pa·s","m²/s","N/m","kg/m³"],0,"The SI unit is the pascal-second (1 Pa·s = 1000 cP)."]],
+[["The Euler buckling load of a column is proportional to:",["L","1/L²","L²","1/L"],1,"P_cr = π²·E·I / (K·L)², so it falls with the square of the length."],
+["Concrete is strongest in:",["Tension","Compression","Torsion","Bending only"],1,"Concrete is strong in compression and weak in tension, hence the steel reinforcement."],
+["Water flows at 3 m/s through a pipe of area 0.02 m². The flow rate is:",["0.06 m³/s","0.6 m³/s","6 m³/s","0.0067 m³/s"],0,"Q = A·v = 0.02 × 3 = 0.06 m³/s."],
+["Terzaghi’s effective stress is:",["σ + u","σ − u","σ × u","σ / u"],1,"σ′ = σ − u: total stress minus pore water pressure."],
+["The maximum bending moment of a simply supported beam under a uniform load w over span L is:",["wL/8","wL²/8","wL²/4","wL/2"],1,"M_max = w·L² / 8, at midspan."],
+["A simply supported beam carries a point load P at midspan. The maximum moment is:",["P·L/4","P·L/2","P·L/8","P·L"],0,"M_max = P·L / 4 at midspan."],
+["The tip deflection of a cantilever under an end load P is:",["P·L³ / (3·E·I)","P·L³ / (48·E·I)","5·w·L⁴ / (384·E·I)","P·L / (A·E)"],0,"A cantilever with an end load deflects by P·L³ / (3·E·I)."],
+["A soil sample has 0.4 m³ of voids and 1.0 m³ of solids. The void ratio is:",["0.29","0.4","0.6","2.5"],1,"e = V_v / V_s = 0.4 / 1.0 = 0.4."],
+["The same sample has 0.4 m³ of voids in 1.4 m³ total. The porosity is:",["0.29","0.4","0.57","0.71"],0,"n = V_v / V = 0.4 / 1.4 ≈ 0.29."],
+["A 50 mm × 50 mm column carries 100 kN. The axial stress is:",["4 MPa","40 MPa","400 MPa","2 MPa"],1,"σ = P / A = 100 000 N / 2500 mm² = 40 MPa."],
+["In τ = c + σ′·tan φ, the symbol c stands for:",["Cohesion","Compressive strength","Consolidation","Creep"],0,"Mohr–Coulomb: c is the soil’s cohesion and φ its friction angle."],
+["The rational method Q = C·i·A is used to estimate:",["Peak storm runoff","Beam deflection","Soil settlement","Concrete strength"],0,"It gives peak runoff from the runoff coefficient, rainfall intensity and catchment area."],
+["The hydraulic radius of a full circular pipe of diameter D is:",["D/4","D/2","D","πD"],0,"R = A / P = (πD²/4) / (πD) = D/4."],
+["A column’s slenderness ratio increases when its:",["Effective length increases","Cross-section area increases","Modulus increases","Load decreases"],0,"λ = K·L / r grows with effective length."],
+["Lowering the water-cement ratio of concrete generally:",["Increases strength","Decreases strength","Has no effect","Makes it more porous"],0,"Less water leaves fewer voids, so strength rises (if it stays workable)."]],
+[["The largest unsigned integer in 8 bits is:",["127","255","256","511"],1,"2⁸ − 1 = 255."],
+["De Morgan’s law says ¬(A·B) equals:",["¬A·¬B","¬A + ¬B","A + B","A·¬B"],1,"The negation of an AND is the OR of the negations."],
+["Binary search on a sorted array has time complexity:",["O(n)","O(log n)","O(n log n)","O(1)"],1,"Each step halves the search range."],
+["If 50% of a program is sped up infinitely, Amdahl’s law gives a maximum overall speedup of:",["1.5×","2×","4×","Unlimited"],1,"S = 1 / (1 − p) = 1 / 0.5 = 2."],
+["Which data structure follows first-in, first-out order?",["Stack","Queue","Tree","Heap"],1,"A queue serves items in the order they arrived."],
+["The range of an 8-bit two’s complement integer is:",["−128 to 127","−127 to 128","0 to 255","−256 to 255"],0,"The range is −2⁷ to 2⁷ − 1."],
+["The binary number 1011 equals which decimal number?",["9","10","11","13"],2,"8 + 0 + 2 + 1 = 11."],
+["The hexadecimal number 0x2F equals:",["15","32","47","63"],2,"2 × 16 + 15 = 47."],
+["The worst-case time complexity of merge sort is:",["O(n)","O(n log n)","O(n²)","O(log n)"],1,"Merge sort always splits and merges in O(n log n) time."],
+["A 2 GHz processor has a clock period of:",["0.5 ns","2 ns","5 ns","0.2 ns"],0,"T = 1 / f = 1 / (2×10⁹) = 0.5 ns."],
+["How many check bits does a Hamming code need for 4 data bits?",["2","3","4","5"],1,"2^r ≥ m + r + 1 gives r = 3 (8 ≥ 8)."],
+["To sample a 4 kHz signal without aliasing you need at least:",["2 kHz","4 kHz","8 kHz","16 kHz"],2,"Nyquist: f_s ≥ 2·f_max = 8 kHz."],
+["Which logic gate outputs 1 only when its two inputs differ?",["AND","OR","XOR","NAND"],2,"XOR is true when exactly one input is true."],
+["A cache has 90% hit rate, 1 ns hit time and 100 ns miss penalty. The average access time is:",["1.1 ns","10 ns","11 ns","101 ns"],2,"AMAT = 1 + 0.1 × 100 = 11 ns."],
+["Which data structure is last-in, first-out?",["Queue","Stack","Array","Hash table"],1,"A stack pops the most recently pushed item first."]]];
+const NQ=10;
+function qset(i){return [...T[i]].sort(()=>Math.random()-.5).slice(0,NQ).map(q=>{const o=q[1].map((text,index)=>({text,index})).sort(()=>Math.random()-.5);return [q[0],o.map(x=>x.text),o.findIndex(x=>x.index===q[2]),q[3]]})}
+function showTest(i){
+  const t=qset(i);
+  $("#tp").innerHTML=t.map((q,n)=>`<fieldset class="q"><legend>${n+1}. ${q[0]}</legend>${q[1].map((o,k)=>`<label><input type="radio" name="q${n}" value="${k}"> ${o}</label>`).join("")}<p class="why" hidden>${q[3]}</p></fieldset>`).join("")+`<div class="qbar"><button class="btn" id="chk" type="button">Check answers</button><button class="btn ghost" id="again" type="button">New set</button><span class="big" id="sc" style="font-size:1.6rem"></span></div>`;
+  $("#chk").onclick=()=>{let s=0;t.forEach((q,n)=>{document.querySelectorAll(`[name=q${n}]`).forEach(r=>{const l=r.parentElement;l.classList.remove("ok","bad");if(+r.value===q[2])l.classList.add("ok");else if(r.checked)l.classList.add("bad");if(r.checked&&+r.value===q[2])s++})});document.querySelectorAll("#tp .why").forEach(w=>w.hidden=false);$("#sc").textContent=`${s} / ${t.length}`};
+  $("#again").onclick=()=>showTest(i);
+}
+tabs("#tt",showTest);
 
 /* careers */
 const C=[
